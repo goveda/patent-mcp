@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: JSON syntax
-        run: for f in *.json .cursor-plugin/*.json; do python3 -m json.tool "$f" > /dev/null || exit 1; done
+        run: for f in *.json .cursor-plugin/*.json plugins/*/.mcp.json plugins/*/.claude-plugin/*.json; do python3 -m json.tool "$f" > /dev/null || exit 1; done
 
       - name: server.json matches MCP registry schema
         run: pipx run check-jsonschema --schemafile "$(jq -r '."$schema"' server.json)" server.json
