@@ -1,0 +1,16 @@
+{
+  "name": "goveda-patent",
+  "displayName": "GoVeda Patent Search",
+  "version": "0.1.0",
+  "description": "Search 220M+ patents, find prior art for an invention, read full patent texts, and check citations, legal status and owners, with links to every source.",
+  "author": { "name": "GoVeda", "url": "https://www.goveda.com" },
+  "homepage": "https://www.goveda.com/en/docs/agent/mcp",
+  "repository": "https://github.com/goveda/patent-mcp",
+  "license": "Apache-2.0",
+  "keywords": ["patent", "patents", "patent-search", "prior-art", "novelty", "patentability", "intellectual-property"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://www.goveda.com/en/docs/agent/mcp",
+  "supportUrl": "https://www.goveda.com/contact",
+  "privacyPolicyUrl": "https://www.goveda.com/privacy",
+  "termsOfServiceUrl": "https://www.goveda.com/terms"
+}

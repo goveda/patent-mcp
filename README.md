@@ -6,7 +6,7 @@ Search patent records, read patent content, follow citations, and research prior
 - Transport: Streamable HTTP
 - Authentication: browser OAuth sign-in with a GoVeda account
 
-This repository contains the Cursor plugin, connection configuration, and documentation. It does not contain the hosted server. No Node.js, bridge process, API key, or token is required in the Cursor configuration.
+This repository contains the Cursor plugin, the [Claude plugin](plugins/goveda-patent/README.md), connection configuration, and documentation. It does not contain the hosted server. No Node.js, bridge process, API key, or token is required in the Cursor configuration.
 
 ## Connect Cursor
 
@@ -68,7 +68,7 @@ Use the current [GoVeda connection guide](https://www.goveda.com/en/docs/agent/m
 
 ## Privacy, support, and license
 
-Tool arguments, including search text or patent references you send, are processed by GoVeda. Only send material you are authorized to share. The plugin contains no local executables, hooks, telemetry, or bundled skills; the hosted service's data handling is described in its privacy policy.
+Tool arguments, including search text or patent references you send, are processed by GoVeda. Only send material you are authorized to share. The Cursor plugin contains no local executables, hooks, telemetry, or bundled skills; the hosted service's data handling is described in its privacy policy.
 
 - [Privacy Policy](https://www.goveda.com/privacy)
 - [Terms of Service](https://www.goveda.com/terms)
