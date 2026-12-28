@@ -8,7 +8,7 @@
   "repository": "https://github.com/goveda/patent-mcp",
   "license": "Apache-2.0",
   "keywords": ["patent", "patents", "patent-search", "prior-art", "novelty", "patentability", "intellectual-property"],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.goveda.com/en/docs/agent/mcp",
   "supportUrl": "https://www.goveda.com/contact",
   "privacyPolicyUrl": "https://www.goveda.com/privacy",
